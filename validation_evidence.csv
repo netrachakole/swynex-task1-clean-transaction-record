@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Unique order IDs,All order_id values unique,0 duplicates,PASS,retail-sales-clean.csv
+T02,Valid dates,All dates parse as YYYY-MM-DD,0 invalid dates,PASS,retail-sales-clean.csv
+T03,Missing prices,No missing unit_price values,0 missing values,PASS,retail-sales-clean.csv

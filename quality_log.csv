@@ -1,0 +1,7 @@
+check,records_affected,finding,action_taken
+Input rows,525,Loaded from retail-sales-raw.csv,Source retained
+Duplicate order IDs,25,Extra duplicate rows removed; first occurrence retained,Deduplicated by order_id
+Invalid dates,10,Unparseable dates after deduplication,Excluded and listed for review
+Missing unit prices,8,Blank unit_price values after deduplication,Excluded; not imputed
+Rejected unique records,17,Union of invalid-date and missing-price records,See rejected_records_for_review.csv
+Final clean rows,483,Rows passing all required checks,See retail-sales-clean.csv

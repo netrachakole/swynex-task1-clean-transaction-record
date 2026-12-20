@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Duplicate order ID check,No duplicate order IDs in clean output,0 duplicate IDs in 483 clean rows,PASS,retail-sales-clean.csv; quality_log.csv
+T02,Missing or empty input check,No missing unit_price values in clean output,0 missing unit_price values in clean output,PASS,retail-sales-clean.csv; rejected_records_for_review.csv
+T03,Constraint violation check,No invalid dates in clean output,0 invalid dates in clean output,PASS,retail-sales-clean.csv; rejected_records_for_review.csv
